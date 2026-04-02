@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Главная — Мой сайт</title>
+    <style>
+        body {
+            font-family: Times New Roman, serif;
+            line-height: 1.4;
+            margin: 0;
+            padding: 10px;
+            color: #000000;
+            background-color: #ffffff;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 10px;
+            border: 1px solid #000000;
+            background-color: #ffffff;
+        }
+        header {
+            background-color: #cccccc;
+            padding: 10px;
+            border-bottom: 2px solid #000000;
+            text-align: center;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #000080;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 15px;
+        }
+        nav ul li a {
+            color: #000080;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        nav ul li a:visited {
+            color: #800080;
+        }
+        .page-section {
+            display: none;
+            padding: 10px 0;
+        }
+        .page-section.active {
+            display: block;
+        }
+        h1 {
+            color: #000080;
+            text-align: center;
+            border-bottom: 2px solid #000080;
+            padding-bottom: 5px;
+        }
+        h2 {
+            color: #000080;
+            border-bottom: 1px dashed #000080;
+            padding-bottom: 3px;
+        }
+        h3 {
+            color: #000080;
+        }
+        .service-block {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #000000;
+            background-color: #f0f0f0;
+        }
+        .service-block img {
+            border: 1px solid #000000;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #cccccc;
+            color: #000000;
+            padding: 5px 10px;
+            text-decoration: none;
+            border: 1px solid #000000;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #dddddd;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            border: 2px solid #000000;
+        }
+        th, td {
+            border: 1px solid #000000;
+            padding: 5px;
+            text-align: left;
+        }
+        th {
+            background-color: #cccccc;
+            color: #000080;
+            font-weight: bold;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #000080;
+        }
+        .advantages {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+        .contact-info {
+            margin-bottom: 20px;
+        }
+        form {
+            max-width: 500px;
+            margin-bottom: 20px;
+            border: 1px solid #000000;
+            padding: 10px;
+            background-color: #f0f0f0;
+        }
+        .form-group {
+            margin-bottom: 10px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #000080;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 3px;
+            border: 1px solid #000000;
+            background-color: #ffffff;
+        }
+        .form-buttons {
+            margin-top: 15px;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 5px 10px;
+            margin-right: 10px;
+            border: 1px solid #000000;
+            background-color: #cccccc;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #cccccc;
+            padding: 10px;
+            text-align: center;
+            margin-top: 20px;
+            border-top: 2px solid #000000;
+        }
+        .download-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 5px 10px;
+            background-color: #cccccc;
+            color: #000000;
+            text-decoration: underline;
+            border: 1px solid #000000;
+        }
+        hr {
+            border: 1px solid #000000;
+        }
+        a {
+            color: #000080;
+        }
+        a:visited {
+            color: #800080;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Мой сайт</div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showPage('home'); return false;">Главная</a></li>
+                <li><a href="#" onclick="showPage('about'); return false;">О компании</a></li>
+                <li><a href="#" onclick="showPage('services'); return false;">Услуги</a></li>
+                <li><a href="#" onclick="showPage('contacts'); return false;">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <section id="home" class="page-section active">
+            <h1>Добро пожаловать на наш сайт</h1>
+            <p>Мы предлагаем высококачественные услуги, которые помогут вашему бизнесу расти и развиваться. Наша команда профессионалов готова решить любые задачи и достичь поставленных целей.</p>
+
+            <div class="service-block">
+                <h2>Консультационные услуги</h2>
+                <p>Профессиональные консультации по развитию вашего бизнеса, анализу рынка и оптимизации бизнес-процессов.</p>
+                <img src="https://i.pinimg.com/736x/db/bd/2a/dbbd2a61a67fc5a8f6282ceb878b32b5.jpg" alt="Консультационные услуги" width="400" height="200">
+            </div>
+
+            <hr>
+
+            <div class="service-block">
+                <h2>Разработка сайтов</h2>
+                <p>Создание современных, адаптивных и функциональных веб-сайтов, которые привлекают клиентов и повышают конверсию.</p>
+                <img src="https://img.freepik.com/premium-vector/coding-neon-iconprogramming-elements-browser-set-simple-icon-websites-web-design-mobile-app-info-graphics-isolated-brick-wall_549897-2466.jpg?semt=ais_hybrid" alt="Разработка сайтов" width="400" height="200">
+            </div>
+
+            <hr>
+
+            <div class="service-block">
+                <h2>Маркетинговые решения</h2>
+                <p>Комплексные маркетинговые стратегии, продвижение в социальных сетях и контекстная реклама для вашего бизнеса.</p>
+                <img src="https://img.freepik.com/premium-vector/neon-icon-hand-holds-phone-with-call-incoming-green-screen-green-background-vector-illustration_104045-4248.jpg?semt=ais_hybrid&w=740" alt="Маркетинговые решения" width="400" height="200">
+            </div>
+
+            <a href="#" class="btn">Узнать больше</a>
+        </section>
+
+
+        <section id="about" class="page-section">
+            <h2>О нашей компании</h2>
+            <p>Наша компания была основана в 2010 году с целью предоставления качественных услуг в сфере консалтинга и веб-разработки. За годы работы мы помогли сотням клиентов достичь своих бизнес-целей и значительно улучшить свои показатели.</p>
+            <p>Мы гордимся своей командой профессионалов, которые постоянно совершенствуют свои навыки и следят за последними трендами в индустрии. Наш подход к работе основан на индивидуальном подходе к каждому клиенту и поиске оптимальных решений.</p>
+
+            <h3>Преимущества работы с нами:</h3>
+            <ol class="advantages">
+                <li>Индивидуальный подход к каждому клиенту</li>
+                <li>Высококвалифицированная команда специалистов</li>
+                <li>Гибкая система ценообразования</li>
+                <li>Соблюдение сроков и качество работ</li>
+                <li>Поддержка после завершения проекта</li>
+            </ol>
+
+            <table>
+                <caption>Наши специалисты</caption>
+                <thead>
+                    <tr>
+                        <th>ФИО</th>
+                        <th>Должность</th>
+                        <th>Опыт работы</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Иванов Иван Иванович</td>
+                        <td>Генеральный директор</td>
+                        <td>15 лет</td>
+                    </tr>
+                    <tr>
+                        <td>Петров Петр Петрович</td>
+                        <td>Технический директор</td>
+                        <td>12 лет</td>
+                    </tr>
+                    <tr>
+                        <td>Сидорова Анна Сергеевна</td>
+                        <td>Руководитель отдела маркетинга</td>
+                        <td>8 лет</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+        </section>
+
+
+        <section id="services" class="page-section">
+            <h2>Наши услуги</h2>
+
+            <div class="service-block">
+                <img src="https://i.pinimg.com/736x/db/bd/2a/dbbd2a61a67fc5a8f6282ceb878b32b5.jpg" alt="Консультационные услуги" width="400" height="200">
+                <h3>Консультационные услуги</h3>
+                <ul>
+                    <li>Анализ текущей ситуации в бизнесе</li>
+                    <li>Разработка стратегии развития</li>
+                    <li>Оптимизация бизнес-процессов</li>
+                    <li>Финансовое консультирование</li>
+                </ul>
+                <p>Цена: 5 000 руб./час</p>
+                <a href="#" class="btn">Заказать</a>
+            </div>
+
+            <hr>
+
+            <div class="service-block">
+                <img src="https://img.freepik.com/premium-vector/coding-neon-iconprogramming-elements-browser-set-simple-icon-websites-web-design-mobile-app-info-graphics-isolated-brick-wall_549897-2466.jpg?semt=ais_hybrid" alt="Разработка сайтов" width="400" height="200">
+                <h3>Разработка сайтов</h3>
+                <ul>
+                    <li>Создание корпоративных сайтов</li>
+                    <li>Разработка интернет-магазинов</li>
+                    <li>Лендинги и промо-страницы</li>
+                    <li>Техническая поддержка и обновления</li>
+                </ul>
+                <p>Цена: от 30 000 руб.</p>
+                <a href="#" class="btn">Заказать</a>
+            </div>
+
+            <hr>
+
+            <div class="service-block">
+                <img src="https://img.freepik.com/premium-vector/neon-icon-hand-holds-phone-with-call-incoming-green-screen-green-background-vector-illustration_104045-4248.jpg?semt=ais_hybrid&w=740" alt="Маркетинговые решения" width="400" height="200">
+                <h3>Маркетинговые решения</h3>
+                <ul>
+                    <li>Разработка маркетинговой стратегии</li>
+                    <li>Продвижение в социальных сетях</li>
+                    <li>Контекстная реклама</li>
+                    <li>SEO-оптимизация</li>
+                </ul>
+                <p>Цена: от 15 000 руб./мес.</p>
+                <a href="#" class="btn">Заказать</a>
+            </div>
+        </section>
+
+
+        <section id="contacts" class="page-section">
+            <h2>Контакты</h2>
+
+            <div class="contact-info">
+                <p><strong>Адрес:</strong> г. Москва, ул. Примерная, д. 123, офис 456</p>
+                <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
+                <p><strong>Email:</strong> info@mysite.ru</p>
+            </div>
+
+            <form action="#" method="get">
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Тема:</label>
+                    <select id="subject" name="subject">
+                        <option value="consultation">Консультация</option>
+                        <option value="cooperation">Сотрудничество</option>
+                        <option value="support">Техническая поддержка</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" rows="4" cols="50"></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Отправить">
+                    <input type="reset" value="Очистить">
+                </div>
+            </form>
+
+            <p><a href="https://maps.google.com" target="_blank">Посмотреть на карте</a></p>
+            <a href="#" class="download-link" download>Скачать прайс-лист</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Мой сайт</p>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+
+            var sections = document.getElementsByClassName('page-section');
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].style.display = 'none';
+            }
+
+
+            document.getElementById(pageId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
